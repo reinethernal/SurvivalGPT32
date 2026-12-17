@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">6dp</dimen>
+    <dimen name="space_sm">10dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">22dp</dimen>
+    <dimen name="space_xl">30dp</dimen>
+
+    <dimen name="radius_sm">10dp</dimen>
+    <dimen name="radius_md">14dp</dimen>
+    <dimen name="radius_lg">18dp</dimen>
+
+    <dimen name="stroke_hair">1dp</dimen>
+    <dimen name="btn_min_height">52dp</dimen>
+    <dimen name="btn_quiet_height">44dp</dimen>
+    <dimen name="status_min_height">108dp</dimen>
+    <dimen name="step_height">36dp</dimen>
+    <dimen name="kit_mark">40dp</dimen>
+</resources>

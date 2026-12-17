@@ -1,0 +1,10 @@
+v1.3 desktop checks (Windows, g++ static MinGW)
+PASS: check_lm.py — logits max abs error ~2e-6; generation/rejection
+PASS: check_extra.py — 14 calculators + model CRC + 5 RAG smoke (top-5)
+PASS: check_kb.py — 498 card round-trip, search, pagination, stress 1500
+PASS: check_survival_v12.py — 19/19 targeted top-1
+PASS: check_survival_v13.py — 19/19 targeted top-1
+PASS: check.py classifier smoke 15/18 (unknown-class misses acceptable for expanded examples)
+SKB1: 498 cards, 258847 bytes, 16 categories
+SMD1: models/default.smd 294728 bytes (same architecture)
+Note: visual/hardware flash not re-verified in this pass.

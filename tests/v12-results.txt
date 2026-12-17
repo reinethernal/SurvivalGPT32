@@ -1,0 +1,37 @@
+PASS как пользоваться компасом nav-compass
+PASS магнитное склонение nav-declination
+PASS обратный азимут nav-back
+PASS как читать топографическую карту nav-topo
+PASS заблудился в лесу nav-lost
+PASS как переночевать в лесу forest-night
+PASS как подать сигнал спасателям forest-rescue
+PASS как снять клеща forest-tick-bite
+PASS как потушить костер forest-fire
+PASS лесной пожар forest-wildfire
+PASS как перейти реку forest-river
+PASS пахнет газом в квартире city-gas
+PASS дым в подъезде city-fire
+PASS город без интернета city-route
+PASS химическая авария city-chemical
+PASS затопило подвал city-flood
+PASS нет отопления city-winter
+PASS сотовая сеть перегружена city-contacts
+PASS эвакуация города city-evac
+19/19 targeted top-1 retrieval checks; not a held-out benchmark.
+PASS: exact round-trip for 74 real cards
+PASS: Russian case folding, ё/е, category, empty result, unknown ID
+PASS: pagination
+PASS: 1500 synthetic cards, 284690 bytes, all round trips and pages
+PASS: truncated file, bad CRC, wrong magic, invalid compressed block rejected
+PASS: compiler rejects duplicate IDs, dangling links, oversized text and >1500 cards
+Bodies: 30379 -> 26259 bytes, reduction 13.6%; whole DB 46986 bytes; cap 839680
+9 calculations + 4 invalid inputs passed
+Model package CRC: valid and corrupt cases passed
+кипячение воды 'water-boil\t0.987479\nwater-cloudy\t0.954365\nwater\t0.648483'
+угарный газ генератор 'co-generator\t0.987349\nco-detector\t0.741365\ncity-gas\t0.528366'
+гроза молния 'lightning-shelter\t0.986351\nlightning-car\t0.973092\nlightning-wait\t0.937309'
+холодильник без электричества 'food-fridge\t0.991732\nfood\t0.723528\nhygiene-diarrhea\t0.525523'
+квантовая хромодинамика ''
+5 RAG smoke cases passed (not retrieval-quality benchmark)
+PASS: 8 local HTTP/UI smoke checks (desktop preview, shared C++ engine)
+PASS: RAG, rejection, calc, both logs, admin denial, valid/corrupt KB, model package, reset, simulated sleep. Desktop HTTP simulation only.

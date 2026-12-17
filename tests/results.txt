@@ -1,0 +1,24 @@
+OK	water	water	0.99993	воду из ручья можно пить
+OK	water	water	0.99928	МОЖНО ЛИ ПИТЬ ВОДУ ИЗ РЕКИ
+OK	kit	kit	0.99991	собираю тревожный рюкзак для семьи
+OK	power	power	0.86881	что делать если нет света
+OK	firstaid	firstaid	0.99586	пострадавший не дышит
+OK	fire	fire	0.99991	в квартире пожар и дым
+OK	flood	flood	0.99714	река затопила улицу
+OK	food	food	1.00000	как сохранить продукты без холодильника
+OK	comms	comms	0.99979	мобильная связь пропала
+OK	cold	cold	0.99969	как согреться в мороз без отопления
+OK	unknown	unknown	0.34992	привет
+OK	unknown	unknown	0.82822	у меня болит зуб
+OK	unknown	unknown	0.99409	как приготовить макароны
+OK	unknown	unknown	0.39140	сколько будет два плюс два
+OK	unknown	unknown	0.96154	какие грибы можно собирать
+OK	unknown	unknown	0.33917	курс доллара
+OK	unknown	unknown	0.14968	
+OK	unknown	unknown	0.19341	123
+Correct 18/18; smoke test only, not a validated accuracy estimate.
+
+HTTP preview: 5 checks passed (local host, dynamic port).
+C++11/C++17 core compilation: passed.
+JavaScript syntax (node --check): passed.
+ESP32 firmware and Android APK: not built.

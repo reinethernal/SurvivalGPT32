@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B3A2F</color>
+
+    <color name="canvas">#121A14</color>
+    <color name="canvas_top">#1C2A1F</color>
+    <color name="canvas_bottom">#0C120E</color>
+    <color name="surface">#1A261C</color>
+    <color name="surface_raised">#243328</color>
+    <color name="surface_quiet">#182218</color>
+    <color name="stroke">#3A4B3C</color>
+    <color name="stroke_strong">#536855</color>
+
+    <color name="ink">#F3ECDC</color>
+    <color name="ink_muted">#A9B5A3</color>
+    <color name="ink_faint">#6F7F6B</color>
+
+    <color name="map_cream">#E8DFC9</color>
+    <color name="map_cream_deep">#D9CFB5</color>
+    <color name="map_ink">#182218</color>
+    <color name="map_muted">#5A6454</color>
+    <color name="map_rule">#C4B89E</color>
+
+    <color name="signal">#E0A93A</color>
+    <color name="signal_pressed">#C08E28</color>
+    <color name="signal_dim">#6B5520</color>
+    <color name="on_signal">#1A1608</color>
+
+    <color name="danger">#C45A48</color>
+    <color name="on_danger">#FFF4F0</color>
+    <color name="ok">#7FA86A</color>
+    <color name="ok_deep">#3D6A42</color>
+
+    <color name="progress_track">#CFC4AB</color>
+    <color name="progress_fill">#2F5E3A</color>
+    <color name="focus_ring">#E0A93A</color>
+</resources>

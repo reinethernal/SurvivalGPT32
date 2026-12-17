@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'ru.survivalgpt.companion'
+ compileSdk 35
+ defaultConfig { applicationId 'ru.survivalgpt.companion'; minSdk 24; targetSdk 35; versionCode 12; versionName '1.2' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ // Local installs: release APK signed with Android debug keystore (no custom keystore).
+ buildTypes {
+  release {
+   minifyEnabled false
+   signingConfig signingConfigs.debug
+  }
+ }
+}

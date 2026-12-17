@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SurvivalGPT" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/canvas</item>
+        <item name="android:colorBackground">@color/canvas</item>
+        <item name="android:statusBarColor">@color/canvas</item>
+        <item name="android:navigationBarColor">@color/canvas_bottom</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_muted</item>
+        <item name="android:colorAccent">@color/signal</item>
+        <item name="android:colorControlActivated">@color/signal</item>
+        <item name="android:colorButtonNormal">@color/surface_raised</item>
+        <item name="android:buttonStyle">@style/Widget.Survival.Button.Secondary</item>
+        <item name="android:alertDialogTheme">@style/Theme.Survival.Dialog</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Survival.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">@color/map_cream</item>
+        <item name="android:textColorPrimary">@color/map_ink</item>
+        <item name="android:textColorSecondary">@color/map_muted</item>
+        <item name="android:colorAccent">@color/progress_fill</item>
+        <item name="android:buttonBarButtonStyle">@style/Widget.Survival.DialogButton</item>
+        <item name="android:windowTitleStyle">@style/Text.Survival.DialogTitle</item>
+    </style>
+</resources>
