@@ -1,0 +1,9 @@
+C++ vs PyTorch INT8-dequantized logits max abs error: 3.3407653807771e-06
+запись: погода — пока неизвестно.
+статус: стоянка, пока неизвестно.
+журнал: база, наблюдение за темой «оборудование».
+место: станция. тема: стоянка.
+наблюдение: стоянка — пока неизвестно.
+5 generation and 3 rejection tests passed
+
+7 HTTP checks passed (desktop preview).

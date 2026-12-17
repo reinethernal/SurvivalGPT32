@@ -1,0 +1,44 @@
+OK	water	water	0.99993	воду из ручья можно пить
+OK	water	water	0.99928	МОЖНО ЛИ ПИТЬ ВОДУ ИЗ РЕКИ
+OK	kit	kit	0.99991	собираю тревожный рюкзак для семьи
+OK	power	power	0.86881	что делать если нет света
+OK	firstaid	firstaid	0.99586	пострадавший не дышит
+OK	fire	fire	0.99991	в квартире пожар и дым
+OK	flood	flood	0.99714	река затопила улицу
+OK	food	food	1.00000	как сохранить продукты без холодильника
+OK	comms	comms	0.99979	мобильная связь пропала
+OK	cold	cold	0.99969	как согреться в мороз без отопления
+OK	unknown	unknown	0.34992	привет
+OK	unknown	unknown	0.82822	у меня болит зуб
+OK	unknown	unknown	0.99409	как приготовить макароны
+OK	unknown	unknown	0.39140	сколько будет два плюс два
+OK	unknown	unknown	0.96154	какие грибы можно собирать
+OK	unknown	unknown	0.33917	курс доллара
+OK	unknown	unknown	0.14968	
+OK	unknown	unknown	0.19341	123
+Correct 18/18; smoke test only, not a validated accuracy estimate.
+C++ vs PyTorch INT8-dequantized logits max abs error: 3.3407653807771e-06
+запись: погода — пока неизвестно.
+статус: стоянка, пока неизвестно.
+журнал: база, наблюдение за темой «оборудование».
+место: станция. тема: стоянка.
+наблюдение: стоянка — пока неизвестно.
+5 generation and 3 rejection tests passed
+PASS: exact round-trip for 34 real cards
+PASS: Russian case folding, ё/е, category, empty result, unknown ID
+PASS: pagination
+PASS: 1500 synthetic cards, 284690 bytes, all round trips and pages
+PASS: truncated file, bad CRC, wrong magic, invalid compressed block rejected
+PASS: compiler rejects duplicate IDs, dangling links, oversized text and >1500 cards
+Bodies: 11923 -> 10436 bytes, reduction 12.5%; whole DB 18962 bytes; cap 839680
+9 calculations + 4 invalid inputs passed
+Model package CRC: valid and corrupt cases passed
+кипячение воды 'water-boil\t0.987479\nwater-cloudy\t0.954365\nwater\t0.648483'
+угарный газ генератор 'co-generator\t0.987349\nco-detector\t0.741365\npower\t0.508315'
+гроза молния 'lightning-shelter\t0.986351\nlightning-car\t0.973092\nlightning-wait\t0.937309'
+холодильник без электричества 'food-fridge\t0.991732\nfood\t0.723528\nhygiene-diarrhea\t0.525523'
+квантовая хромодинамика ''
+5 RAG smoke cases passed (not retrieval-quality benchmark)
+PASS: 8 local HTTP/UI smoke checks (desktop preview, shared C++ engine)
+PASS: RAG, rejection, calc, both logs, admin denial, valid/corrupt KB, model package, reset, simulated sleep. Desktop HTTP simulation only.
+JavaScript syntax: PASS

@@ -1,0 +1,8 @@
+PASS: exact round-trip for 34 real cards
+PASS: Russian case folding, ё/е, category, empty result, unknown ID
+PASS: pagination
+PASS: 1500 synthetic cards, 284690 bytes, all round trips and pages
+PASS: truncated file, bad CRC, wrong magic, invalid compressed block rejected
+PASS: compiler rejects duplicate IDs, dangling links, oversized text and >1500 cards
+Bodies: 11923 -> 10436 bytes, reduction 12.5%; whole DB 18962 bytes; cap 839680
+PASS: 8 local HTTP/UI smoke checks (desktop preview, shared C++ engine)

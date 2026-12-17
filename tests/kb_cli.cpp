@@ -1,0 +1,11 @@
+#include "../firmware/SurvivalGPT32/knowledge.h"
+#include <fstream>
+#include <iostream>
+#include <vector>
+#include <set>
+#include <string>
+static bool rd(void* c,uint32_t p,void* out,size_t n){auto& a=*static_cast<std::vector<uint8_t>*>(c);memcpy(out,a.data()+p,n);return true;}
+static std::string arg_utf8(const char* a){if(a&&a[0]=='@'){std::ifstream f(a+1,std::ios::binary);return std::string((std::istreambuf_iterator<char>(f)),{});}return a?a:"";}
+void quote(const char* s){std::cout<<'"';for(;*s;s++){unsigned char c=*s;if(c=='"'||c=='\\')std::cout<<'\\'<<*s;else if(c<32){char b[7];snprintf(b,7,"\\u%04x",c);std::cout<<b;}else std::cout<<*s;}std::cout<<'"';}
+void summary(kb::Meta& m){std::cout<<"{\"id\":";quote(m.field[0]);std::cout<<",\"title\":";quote(m.field[1]);std::cout<<",\"category\":";quote(m.field[2]);}
+int main(int argc,char** argv){if(argc<3)return 2;std::ifstream f(argv[1],std::ios::binary);std::vector<uint8_t> b((std::istreambuf_iterator<char>(f)),{});kb::DB d;if(!d.open({&b,(uint32_t)b.size(),rd}))return 3;std::string mode=argv[2];kb::Meta m;char body[4097];if(mode=="verify"){for(int i=0;i<d.count;i++)if(!d.meta(i,m)||!d.body(i,body,sizeof(body)))return 4;std::cout<<d.count;return 0;}if(mode=="status"){std::cout<<"{\"count\":"<<d.count<<",\"bytes\":"<<b.size()<<",\"origin\":\"preview\"}";return 0;}if(mode=="categories"){std::set<std::string> seen;bool first=true;std::cout<<'[';for(int i=0;i<d.count;i++)if(d.meta(i,m)&&seen.insert(m.field[2]).second){if(!first)std::cout<<',';first=false;quote(m.field[2]);}std::cout<<']';return 0;}if(mode=="card"&&argc==4){std::string id=arg_utf8(argv[3]);for(int i=0;i<d.count;i++)if(d.meta(i,m)&&id==m.field[0]){if(!d.body(i,body,sizeof(body)))return 4;summary(m);const char* names[]={"tags","related","source"};for(int j=0;j<3;j++){std::cout<<",\""<<names[j]<<"\":";quote(m.field[j+3]);}std::cout<<",\"answer\":";quote(body);std::cout<<'}';return 0;}return 5;}if(mode=="search"&&argc==6){int i=std::stoi(argv[5]);if(i<0||i>d.count)return 2;std::string q=arg_utf8(argv[3]),cat=arg_utf8(argv[4]);std::cout<<"{\"items\":[";int n=0;for(;i<d.count&&n<12;i++)if(d.meta(i,m)&&kb::matches(m,q.c_str(),cat.c_str())){if(n++)std::cout<<',';summary(m);std::cout<<'}';}std::cout<<"],\"next\":";if(i<d.count)std::cout<<i;else std::cout<<"null";std::cout<<'}';return 0;}return 2;}
